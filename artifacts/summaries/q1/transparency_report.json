@@ -1,0 +1,566 @@
+{
+  "version": "RC-HBF v6",
+  "args": {
+    "data": ".\\2026_MCM_Problem_C_Data_clean.csv",
+    "outdir": ".\\results_pipeline\\SA_big\\Q1_tau0.08_gamma0.65\\q1_full",
+    "draws": 120,
+    "tune": 120,
+    "chains": 2,
+    "cores": 2,
+    "seed": 2026,
+    "rolling_eval": 0,
+    "cross_season": 0,
+    "test_season_min": 6,
+    "vote_pool": NaN,
+    "target_accept": 0.97,
+    "max_treedepth": 15,
+    "tau_rank": 0.08,
+    "enable_q4_hooks": 0,
+    "pop_gamma": 0.65,
+    "min_obs_rate": 0.7,
+    "sigma_l_scale": 0.15,
+    "sigma_a_scale": 0.8,
+    "kappa_lam": 1.0,
+    "delta_js_scale": 3.0,
+    "top_ind_k": 8,
+    "rolling_stride": 1,
+    "rolling_cap": 0,
+    "internal_validity": 1,
+    "iv_kprob": 400,
+    "iv_ppc_draws": 800,
+    "iv_det_judgesave": 1,
+    "season_min": null,
+    "season_max": null,
+    "seasons": "",
+    "notify_email": 0,
+    "notify_to": "",
+    "notify_mode": "auto",
+    "notify_webhook": "",
+    "notify_local": 1,
+    "notify_timeout": 8.0
+  },
+  "season_rule": {
+    "1-2": "rank",
+    "3-27": "percent",
+    "28+": "rank_judgesave"
+  },
+  "n_seasons": 34,
+  "seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34
+  ],
+  "data_overview": {
+    "per_season": {
+      "1": {
+        "n_contestants": 6,
+        "max_week": 6,
+        "n_elim_weeks": 3,
+        "n_elim_weeks_used": 3,
+        "rule_mode": "rank"
+      },
+      "2": {
+        "n_contestants": 10,
+        "max_week": 8,
+        "n_elim_weeks": 7,
+        "n_elim_weeks_used": 7,
+        "rule_mode": "rank"
+      },
+      "3": {
+        "n_contestants": 11,
+        "max_week": 10,
+        "n_elim_weeks": 7,
+        "n_elim_weeks_used": 7,
+        "rule_mode": "percent"
+      },
+      "4": {
+        "n_contestants": 11,
+        "max_week": 10,
+        "n_elim_weeks": 8,
+        "n_elim_weeks_used": 8,
+        "rule_mode": "percent"
+      },
+      "5": {
+        "n_contestants": 12,
+        "max_week": 10,
+        "n_elim_weeks": 9,
+        "n_elim_weeks_used": 9,
+        "rule_mode": "percent"
+      },
+      "6": {
+        "n_contestants": 12,
+        "max_week": 10,
+        "n_elim_weeks": 8,
+        "n_elim_weeks_used": 8,
+        "rule_mode": "percent"
+      },
+      "7": {
+        "n_contestants": 13,
+        "max_week": 10,
+        "n_elim_weeks": 8,
+        "n_elim_weeks_used": 8,
+        "rule_mode": "percent"
+      },
+      "8": {
+        "n_contestants": 13,
+        "max_week": 11,
+        "n_elim_weeks": 9,
+        "n_elim_weeks_used": 9,
+        "rule_mode": "percent"
+      },
+      "9": {
+        "n_contestants": 16,
+        "max_week": 10,
+        "n_elim_weeks": 9,
+        "n_elim_weeks_used": 9,
+        "rule_mode": "percent"
+      },
+      "10": {
+        "n_contestants": 11,
+        "max_week": 10,
+        "n_elim_weeks": 8,
+        "n_elim_weeks_used": 8,
+        "rule_mode": "percent"
+      },
+      "11": {
+        "n_contestants": 12,
+        "max_week": 10,
+        "n_elim_weeks": 9,
+        "n_elim_weeks_used": 9,
+        "rule_mode": "percent"
+      },
+      "12": {
+        "n_contestants": 11,
+        "max_week": 10,
+        "n_elim_weeks": 8,
+        "n_elim_weeks_used": 8,
+        "rule_mode": "percent"
+      },
+      "13": {
+        "n_contestants": 12,
+        "max_week": 10,
+        "n_elim_weeks": 9,
+        "n_elim_weeks_used": 9,
+        "rule_mode": "percent"
+      },
+      "14": {
+        "n_contestants": 12,
+        "max_week": 10,
+        "n_elim_weeks": 8,
+        "n_elim_weeks_used": 8,
+        "rule_mode": "percent"
+      },
+      "15": {
+        "n_contestants": 13,
+        "max_week": 10,
+        "n_elim_weeks": 7,
+        "n_elim_weeks_used": 7,
+        "rule_mode": "percent"
+      },
+      "16": {
+        "n_contestants": 12,
+        "max_week": 10,
+        "n_elim_weeks": 8,
+        "n_elim_weeks_used": 8,
+        "rule_mode": "percent"
+      },
+      "17": {
+        "n_contestants": 12,
+        "max_week": 11,
+        "n_elim_weeks": 9,
+        "n_elim_weeks_used": 9,
+        "rule_mode": "percent"
+      },
+      "18": {
+        "n_contestants": 12,
+        "max_week": 10,
+        "n_elim_weeks": 7,
+        "n_elim_weeks_used": 7,
+        "rule_mode": "percent"
+      },
+      "19": {
+        "n_contestants": 13,
+        "max_week": 11,
+        "n_elim_weeks": 10,
+        "n_elim_weeks_used": 10,
+        "rule_mode": "percent"
+      },
+      "20": {
+        "n_contestants": 12,
+        "max_week": 10,
+        "n_elim_weeks": 8,
+        "n_elim_weeks_used": 8,
+        "rule_mode": "percent"
+      },
+      "21": {
+        "n_contestants": 13,
+        "max_week": 11,
+        "n_elim_weeks": 7,
+        "n_elim_weeks_used": 7,
+        "rule_mode": "percent"
+      },
+      "22": {
+        "n_contestants": 12,
+        "max_week": 10,
+        "n_elim_weeks": 7,
+        "n_elim_weeks_used": 7,
+        "rule_mode": "percent"
+      },
+      "23": {
+        "n_contestants": 13,
+        "max_week": 11,
+        "n_elim_weeks": 9,
+        "n_elim_weeks_used": 9,
+        "rule_mode": "percent"
+      },
+      "24": {
+        "n_contestants": 12,
+        "max_week": 10,
+        "n_elim_weeks": 8,
+        "n_elim_weeks_used": 8,
+        "rule_mode": "percent"
+      },
+      "25": {
+        "n_contestants": 13,
+        "max_week": 10,
+        "n_elim_weeks": 8,
+        "n_elim_weeks_used": 8,
+        "rule_mode": "percent"
+      },
+      "26": {
+        "n_contestants": 10,
+        "max_week": 4,
+        "n_elim_weeks": 3,
+        "n_elim_weeks_used": 3,
+        "rule_mode": "percent"
+      },
+      "27": {
+        "n_contestants": 13,
+        "max_week": 9,
+        "n_elim_weeks": 7,
+        "n_elim_weeks_used": 7,
+        "rule_mode": "percent"
+      },
+      "28": {
+        "n_contestants": 12,
+        "max_week": 11,
+        "n_elim_weeks": 7,
+        "n_elim_weeks_used": 7,
+        "rule_mode": "rank_judgesave"
+      },
+      "29": {
+        "n_contestants": 15,
+        "max_week": 11,
+        "n_elim_weeks": 9,
+        "n_elim_weeks_used": 9,
+        "rule_mode": "rank_judgesave"
+      },
+      "30": {
+        "n_contestants": 15,
+        "max_week": 10,
+        "n_elim_weeks": 8,
+        "n_elim_weeks_used": 8,
+        "rule_mode": "rank_judgesave"
+      },
+      "31": {
+        "n_contestants": 16,
+        "max_week": 10,
+        "n_elim_weeks": 9,
+        "n_elim_weeks_used": 9,
+        "rule_mode": "rank_judgesave"
+      },
+      "32": {
+        "n_contestants": 14,
+        "max_week": 11,
+        "n_elim_weeks": 9,
+        "n_elim_weeks_used": 9,
+        "rule_mode": "rank_judgesave"
+      },
+      "33": {
+        "n_contestants": 13,
+        "max_week": 9,
+        "n_elim_weeks": 6,
+        "n_elim_weeks_used": 6,
+        "rule_mode": "rank_judgesave"
+      },
+      "34": {
+        "n_contestants": 14,
+        "max_week": 11,
+        "n_elim_weeks": 8,
+        "n_elim_weeks_used": 8,
+        "rule_mode": "rank_judgesave"
+      }
+    }
+  },
+  "posterior_diagnostics": [
+    {
+      "season": 1,
+      "rhat_max": 1.0203,
+      "ess_bulk_min": 160.3992,
+      "ess_tail_min": 63.9646,
+      "divergences": 3
+    },
+    {
+      "season": 2,
+      "rhat_max": 1.0154,
+      "ess_bulk_min": 112.9771,
+      "ess_tail_min": 54.8132,
+      "divergences": 0
+    },
+    {
+      "season": 3,
+      "rhat_max": 1.0455,
+      "ess_bulk_min": 100.7934,
+      "ess_tail_min": 100.5202,
+      "divergences": 4
+    },
+    {
+      "season": 4,
+      "rhat_max": 1.0303,
+      "ess_bulk_min": 112.6407,
+      "ess_tail_min": 67.8591,
+      "divergences": 4
+    },
+    {
+      "season": 5,
+      "rhat_max": 1.0224,
+      "ess_bulk_min": 145.4108,
+      "ess_tail_min": 119.5489,
+      "divergences": 4
+    },
+    {
+      "season": 6,
+      "rhat_max": 1.0611,
+      "ess_bulk_min": 111.1264,
+      "ess_tail_min": 57.8243,
+      "divergences": 8
+    },
+    {
+      "season": 7,
+      "rhat_max": 1.0261,
+      "ess_bulk_min": 102.6263,
+      "ess_tail_min": 68.3366,
+      "divergences": 2
+    },
+    {
+      "season": 8,
+      "rhat_max": 1.0277,
+      "ess_bulk_min": 113.1963,
+      "ess_tail_min": 93.7403,
+      "divergences": 6
+    },
+    {
+      "season": 9,
+      "rhat_max": 1.068,
+      "ess_bulk_min": 50.6662,
+      "ess_tail_min": 42.4887,
+      "divergences": 3
+    },
+    {
+      "season": 10,
+      "rhat_max": 1.0162,
+      "ess_bulk_min": 220.6294,
+      "ess_tail_min": 116.518,
+      "divergences": 11
+    },
+    {
+      "season": 11,
+      "rhat_max": 1.0191,
+      "ess_bulk_min": 191.3109,
+      "ess_tail_min": 71.9727,
+      "divergences": 3
+    },
+    {
+      "season": 12,
+      "rhat_max": 1.0611,
+      "ess_bulk_min": 176.517,
+      "ess_tail_min": 63.1498,
+      "divergences": 3
+    },
+    {
+      "season": 13,
+      "rhat_max": 1.0203,
+      "ess_bulk_min": 184.878,
+      "ess_tail_min": 127.0317,
+      "divergences": 1
+    },
+    {
+      "season": 14,
+      "rhat_max": 1.0324,
+      "ess_bulk_min": 112.1752,
+      "ess_tail_min": 76.2157,
+      "divergences": 0
+    },
+    {
+      "season": 15,
+      "rhat_max": 1.0361,
+      "ess_bulk_min": 125.7318,
+      "ess_tail_min": 27.0113,
+      "divergences": 6
+    },
+    {
+      "season": 16,
+      "rhat_max": 1.0209,
+      "ess_bulk_min": 115.0669,
+      "ess_tail_min": 37.0417,
+      "divergences": 2
+    },
+    {
+      "season": 17,
+      "rhat_max": 1.0178,
+      "ess_bulk_min": 143.0277,
+      "ess_tail_min": 74.664,
+      "divergences": 3
+    },
+    {
+      "season": 18,
+      "rhat_max": 1.0247,
+      "ess_bulk_min": 178.0544,
+      "ess_tail_min": 75.7293,
+      "divergences": 3
+    },
+    {
+      "season": 19,
+      "rhat_max": 1.0226,
+      "ess_bulk_min": 96.0426,
+      "ess_tail_min": 57.1415,
+      "divergences": 6
+    },
+    {
+      "season": 20,
+      "rhat_max": 1.0275,
+      "ess_bulk_min": 140.3477,
+      "ess_tail_min": 74.542,
+      "divergences": 1
+    },
+    {
+      "season": 21,
+      "rhat_max": 1.0281,
+      "ess_bulk_min": 172.8658,
+      "ess_tail_min": 62.2085,
+      "divergences": 5
+    },
+    {
+      "season": 22,
+      "rhat_max": 1.0707,
+      "ess_bulk_min": 261.314,
+      "ess_tail_min": 106.0271,
+      "divergences": 3
+    },
+    {
+      "season": 23,
+      "rhat_max": 1.0152,
+      "ess_bulk_min": 111.8829,
+      "ess_tail_min": 71.1916,
+      "divergences": 4
+    },
+    {
+      "season": 24,
+      "rhat_max": 1.0633,
+      "ess_bulk_min": 70.4664,
+      "ess_tail_min": 53.7695,
+      "divergences": 1
+    },
+    {
+      "season": 25,
+      "rhat_max": 1.0236,
+      "ess_bulk_min": 149.5302,
+      "ess_tail_min": 126.5004,
+      "divergences": 1
+    },
+    {
+      "season": 26,
+      "rhat_max": 1.0241,
+      "ess_bulk_min": 170.0121,
+      "ess_tail_min": 114.5415,
+      "divergences": 1
+    },
+    {
+      "season": 27,
+      "rhat_max": 1.0499,
+      "ess_bulk_min": 182.674,
+      "ess_tail_min": 120.094,
+      "divergences": 7
+    },
+    {
+      "season": 28,
+      "rhat_max": 1.0277,
+      "ess_bulk_min": 113.5432,
+      "ess_tail_min": 66.813,
+      "divergences": 4
+    },
+    {
+      "season": 29,
+      "rhat_max": 1.024,
+      "ess_bulk_min": 145.1603,
+      "ess_tail_min": 91.9871,
+      "divergences": 5
+    },
+    {
+      "season": 30,
+      "rhat_max": 1.0376,
+      "ess_bulk_min": 137.1074,
+      "ess_tail_min": 59.4392,
+      "divergences": 2
+    },
+    {
+      "season": 31,
+      "rhat_max": 1.0256,
+      "ess_bulk_min": 195.1278,
+      "ess_tail_min": 93.4348,
+      "divergences": 3
+    },
+    {
+      "season": 32,
+      "rhat_max": 1.0284,
+      "ess_bulk_min": 102.0772,
+      "ess_tail_min": 81.6093,
+      "divergences": 3
+    },
+    {
+      "season": 33,
+      "rhat_max": 1.0193,
+      "ess_bulk_min": 225.7569,
+      "ess_tail_min": 93.7663,
+      "divergences": 5
+    },
+    {
+      "season": 34,
+      "rhat_max": 1.0275,
+      "ess_bulk_min": 113.7794,
+      "ess_tail_min": 89.5078,
+      "divergences": 1
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "system": "era",
+  "pop_gamma": 0.65,
+  "wj_min": 0.35,
+  "wj_max": 0.75,
+  "min_obs_rate": 0.7,
+  "wj_fuse_cap": 0.45,
+  "eps": 1e-06,
+  "tauJ": 1.0,
+  "deterministic": 1,
+  "judge_save_delta": 3.0,
+  "judge_save_trigger": "zgap",
+  "judge_save_zdelta": 0.8,
+  "judge_save_gap_thr": 0.35,
+  "judge_save_jdiff_thr": 5.0,
+  "disagree_thr20": 20.0,
+  "disagree_thr30": 30.0,
+  "danger_norm": "raw"
+}

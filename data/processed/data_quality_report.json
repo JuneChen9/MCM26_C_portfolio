@@ -1,0 +1,22 @@
+{
+  "in_csv": "2026_MCM_Problem_C_Data.csv",
+  "n_rows": 421,
+  "n_cols": 53,
+  "issues": [
+    {
+      "type": "score_zero_as_missing",
+      "count": 4671
+    },
+    {
+      "type": "elim_week_missing_judges",
+      "count": 1,
+      "example_row_idx": [
+        204
+      ]
+    }
+  ],
+  "zeros_replaced_as_nan": 4671,
+  "bad_age_count": 0,
+  "elim_week_missing_judges_rows": 1,
+  "needs_cleaning": true
+}

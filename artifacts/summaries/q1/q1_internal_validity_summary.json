@@ -1,0 +1,36 @@
+{
+  "n_rows": 264,
+  "n_used": 264,
+  "main_hit_rate": 0.36742424242424243,
+  "mean_nll": 0.7839474913132939,
+  "mean_p_set": 0.4632072251582396,
+  "mean_ppc_hit_rate": 0.2899305555555555,
+  "mean_ppc_overlap": 0.3291456228956229,
+  "mean_ppc_pval2_judge_pct_mean": 0.28497474747474755,
+  "by_rule_mode": [
+    {
+      "rule_mode": "percent",
+      "n_used": 198,
+      "main_hit_rate": 0.37373737373737376,
+      "mean_nll": 0.7280078972604519,
+      "mean_ppc_hit_rate": 0.2870791245791246,
+      "mean_ppc_overlap": 0.3273288439955107
+    },
+    {
+      "rule_mode": "rank",
+      "n_used": 10,
+      "main_hit_rate": 0.3,
+      "mean_nll": 0.7289710737702004,
+      "mean_ppc_hit_rate": 0.29,
+      "mean_ppc_overlap": 0.29
+    },
+    {
+      "rule_mode": "rank_judgesave",
+      "n_used": 56,
+      "main_hit_rate": 0.35714285714285715,
+      "mean_nll": 0.9915511305613948,
+      "mean_ppc_hit_rate": 0.29999999999999993,
+      "mean_ppc_overlap": 0.34255952380952376
+    }
+  ]
+}

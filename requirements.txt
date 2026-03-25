@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+matplotlib
+pymc
+pytensor
+arviz
+xarray
+h5netcdf
+netcdf4
+tqdm

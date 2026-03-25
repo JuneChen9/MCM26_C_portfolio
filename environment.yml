@@ -1,0 +1,17 @@
+name: mcm26
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - pandas
+  - scikit-learn
+  - pymc
+  - pytensor
+  - arviz
+  - matplotlib
+  - xarray
+  - h5netcdf
+  - netcdf4
+  - tqdm
