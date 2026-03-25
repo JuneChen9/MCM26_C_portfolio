@@ -2,6 +2,8 @@
 
 Team Control Number: `2613860`
 
+Repository URL: `https://github.com/JuneChen9/MCM26_C_portfolio`
+
 This repository is a cleaned portfolio version of the 2026 MCM/ICM Problem C project, built around the paper **"Silence the Noise, Amplify the Pulse: Correcting Structural Inversion via Dynamic Entropy Regulation."** It packages the final paper, reproducible core code, curated result artifacts, and interview-friendly documentation in a GitHub-ready structure.
 
 ## Project Overview
